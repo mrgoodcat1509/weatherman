@@ -1,0 +1,343 @@
+# Station metadata for all 22 Weatherman stations
+# Source: NOAA, FAA, Climate data
+
+KHOU:
+  name: "William P. Hobby Airport"
+  city: "Houston"
+  state: "TX"
+  latitude: 29.6454
+  longitude: -95.2789
+  elevation_ft: 46
+  forecast_office: "HGX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/Chicago"
+  challenges:
+    - "sea_breeze"
+    - "afternoon_convection"
+  predictability_score: 6.5
+
+KMDW:
+  name: "Chicago Midway International"
+  city: "Chicago"
+  state: "IL"
+  latitude: 41.7860
+  longitude: -87.7524
+  elevation_ft: 620
+  forecast_office: "LOT"
+  climate_zone: "continental"
+  timezone: "America/Chicago"
+  challenges:
+    - "lake_effect"
+    - "rapid_changes"
+  predictability_score: 5.5
+
+KPHX:
+  name: "Phoenix Sky Harbor International"
+  city: "Phoenix"
+  state: "AZ"
+  latitude: 33.4343
+  longitude: -112.0116
+  elevation_ft: 1135
+  forecast_office: "PSR"
+  climate_zone: "desert"
+  timezone: "America/Phoenix"
+  challenges:
+    - "extreme_heat"
+  predictability_score: 7.5
+
+KLAX:
+  name: "Los Angeles International"
+  city: "Los Angeles"
+  state: "CA"
+  latitude: 33.9425
+  longitude: -118.4081
+  elevation_ft: 125
+  forecast_office: "LOX"
+  climate_zone: "mediterranean"
+  timezone: "America/Los_Angeles"
+  challenges:
+    - "marine_layer"
+    - "microclimates"
+  predictability_score: 7.0
+
+KBKF:
+  name: "Buckley Space Force Base"
+  city: "Denver"
+  state: "CO"
+  latitude: 39.7017
+  longitude: -104.7519
+  elevation_ft: 5662
+  forecast_office: "BOU"
+  climate_zone: "semi_arid"
+  timezone: "America/Denver"
+  challenges:
+    - "elevation"
+    - "chinook_winds"
+  predictability_score: 5.0
+
+KLGA:
+  name: "LaGuardia Airport"
+  city: "New York"
+  state: "NY"
+  latitude: 40.7772
+  longitude: -73.8726
+  elevation_ft: 21
+  forecast_office: "OKX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/New_York"
+  challenges:
+    - "urban_heat_island"
+    - "coastal_effects"
+  predictability_score: 6.0
+
+KDCA:
+  name: "Ronald Reagan Washington National"
+  city: "Washington"
+  state: "DC"
+  latitude: 38.8521
+  longitude: -77.0372
+  elevation_ft: 13
+  forecast_office: "LWX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/New_York"
+  challenges:
+    - "urban_heat"
+    - "summer_storms"
+  predictability_score: 6.0
+
+KSFO:
+  name: "San Francisco International"
+  city: "San Francisco"
+  state: "CA"
+  latitude: 37.6213
+  longitude: -122.3790
+  elevation_ft: 13
+  forecast_office: "MTR"
+  climate_zone: "mediterranean"
+  timezone: "America/Los_Angeles"
+  challenges:
+    - "marine_layer"
+    - "fog"
+  predictability_score: 6.5
+
+KMIA:
+  name: "Miami International"
+  city: "Miami"
+  state: "FL"
+  latitude: 25.7959
+  longitude: -80.2870
+  elevation_ft: 11
+  forecast_office: "MFL"
+  climate_zone: "tropical"
+  timezone: "America/New_York"
+  challenges:
+    - "sea_breezes"
+    - "afternoon_storms"
+  predictability_score: 6.0
+
+KAUS:
+  name: "Austin-Bergstrom International"
+  city: "Austin"
+  state: "TX"
+  latitude: 30.1975
+  longitude: -97.6664
+  elevation_ft: 489
+  forecast_office: "EWX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/Chicago"
+  challenges:
+    - "hill_country_effects"
+  predictability_score: 6.5
+
+KBOS:
+  name: "Logan International"
+  city: "Boston"
+  state: "MA"
+  latitude: 42.3656
+  longitude: -71.0096
+  elevation_ft: 20
+  forecast_office: "BOX"
+  climate_zone: "continental"
+  timezone: "America/New_York"
+  challenges:
+    - "noreasters"
+    - "coastal_effects"
+  predictability_score: 5.5
+
+KATL:
+  name: "Hartsfield-Jackson Atlanta International"
+  city: "Atlanta"
+  state: "GA"
+  latitude: 33.6407
+  longitude: -84.4277
+  elevation_ft: 1026
+  forecast_office: "FFC"
+  climate_zone: "humid_subtropical"
+  timezone: "America/New_York"
+  challenges:
+    - "thunderstorms"
+    - "urban_heat"
+  predictability_score: 6.0
+
+KLAS:
+  name: "Harry Reid International"
+  city: "Las Vegas"
+  state: "NV"
+  latitude: 36.0840
+  longitude: -115.1537
+  elevation_ft: 2181
+  forecast_office: "VEF"
+  climate_zone: "desert"
+  timezone: "America/Los_Angeles"
+  challenges:
+    - "extreme_heat"
+    - "dry_microbursts"
+  predictability_score: 7.5
+
+KDTW:
+  name: "Detroit Metropolitan Wayne County"
+  city: "Detroit"
+  state: "MI"
+  latitude: 42.2124
+  longitude: -83.3534
+  elevation_ft: 645
+  forecast_office: "DTX"
+  climate_zone: "continental"
+  timezone: "America/New_York"
+  challenges:
+    - "lake_effect"
+    - "industrial_effects"
+  predictability_score: 5.5
+
+KDFW:
+  name: "Dallas-Fort Worth International"
+  city: "Dallas"
+  state: "TX"
+  latitude: 32.8968
+  longitude: -97.0380
+  elevation_ft: 607
+  forecast_office: "FWD"
+  climate_zone: "humid_subtropical"
+  timezone: "America/Chicago"
+  challenges:
+    - "tornado_alley"
+    - "heat"
+  predictability_score: 6.5
+
+KCLT:
+  name: "Charlotte Douglas International"
+  city: "Charlotte"
+  state: "NC"
+  latitude: 35.2140
+  longitude: -80.9431
+  elevation_ft: 748
+  forecast_office: "GSP"
+  climate_zone: "humid_subtropical"
+  timezone: "America/New_York"
+  challenges:
+    - "piedmont_effects"
+  predictability_score: 6.5
+
+KSEA:
+  name: "Seattle-Tacoma International"
+  city: "Seattle"
+  state: "WA"
+  latitude: 47.4502
+  longitude: -122.3088
+  elevation_ft: 433
+  forecast_office: "SEW"
+  climate_zone: "marine_west_coast"
+  timezone: "America/Los_Angeles"
+  challenges:
+    - "marine_layer"
+    - "rain_shadows"
+  predictability_score: 5.5
+
+KOKC:
+  name: "Will Rogers World Airport"
+  city: "Oklahoma City"
+  state: "OK"
+  latitude: 35.3931
+  longitude: -97.6007
+  elevation_ft: 1295
+  forecast_office: "OUN"
+  climate_zone: "continental"
+  timezone: "America/Chicago"
+  challenges:
+    - "tornado_alley"
+    - "dry_line"
+  predictability_score: 5.5
+
+KPHL:
+  name: "Philadelphia International"
+  city: "Philadelphia"
+  state: "PA"
+  latitude: 39.8744
+  longitude: -75.2424
+  elevation_ft: 36
+  forecast_office: "PHI"
+  climate_zone: "humid_subtropical"
+  timezone: "America/New_York"
+  challenges:
+    - "urban_heat"
+    - "coastal"
+  predictability_score: 6.0
+
+KMSP:
+  name: "Minneapolis-Saint Paul International"
+  city: "Minneapolis"
+  state: "MN"
+  latitude: 44.8848
+  longitude: -93.2223
+  elevation_ft: 841
+  forecast_office: "MPX"
+  climate_zone: "continental"
+  timezone: "America/Chicago"
+  challenges:
+    - "extreme_cold"
+    - "lake_effect"
+  predictability_score: 5.0
+
+KBNA:
+  name: "Nashville International"
+  city: "Nashville"
+  state: "TN"
+  latitude: 36.1263
+  longitude: -86.6774
+  elevation_ft: 599
+  forecast_office: "OHX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/Chicago"
+  challenges:
+    - "cumberland_plateau_effects"
+  predictability_score: 6.5
+
+KSAT:
+  name: "San Antonio International"
+  city: "San Antonio"
+  state: "TX"
+  latitude: 29.5337
+  longitude: -98.4698
+  elevation_ft: 809
+  forecast_office: "EWX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/Chicago"
+  challenges:
+    - "hill_country"
+    - "heat"
+  predictability_score: 6.5
+
+KJAX:
+  name: "Jacksonville International"
+  city: "Jacksonville"
+  state: "FL"
+  latitude: 30.4941
+  longitude: -81.6879
+  elevation_ft: 30
+  forecast_office: "JAX"
+  climate_zone: "humid_subtropical"
+  timezone: "America/New_York"
+  challenges:
+    - "sea_breeze"
+    - "afternoon_storms"
+  predictability_score: 6.5
